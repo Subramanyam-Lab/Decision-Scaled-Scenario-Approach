@@ -199,7 +199,8 @@ environment variables `OMP_NUM_THREADS`, `OPENBLAS_NUM_THREADS`, and
 `MKL_NUM_THREADS` set to 1. During the first 25 minutes of this run,
 `guarantee_check.py` was running on the same machine. Afterwards, two blocks of
 25 trials, one per worker process, took about 280 s, which corresponds to
-about 5600 s for the whole run.
+about 5600 s for the whole run. This affects only the recorded times and no
+result of the paper, because the paper reports no run times or solve times.
 
 A rerun reproduces the distributed results up to floating-point effects, not
 necessarily bit for bit. In a rerun of the first 20 trials in

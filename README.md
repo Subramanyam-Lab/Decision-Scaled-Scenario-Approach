@@ -83,8 +83,10 @@ optimization experiment (`results/run_log.txt`), and `guarantee_check.py` took
 34 s and 589 s, respectively. The time of the norm optimization
 experiment includes about 600 s that are due to another job running on the
 same machine during the first 25 minutes of the run
-(`norm_optimization/README.md`). Each of `aggregate.py`, `make_figure.py`, and
-`validate_violation.py` took less than three minutes.
+(`norm_optimization/README.md`). This affects only the recorded times and no
+result of the paper, because the paper reports no run times or solve times.
+Each of `aggregate.py`, `make_figure.py`, and `validate_violation.py` took less
+than three minutes.
 
 The steps can also be run separately. Without `results/raw/`, `aggregate.py`
 recomputes `summary.csv` from the distributed `raw_results.csv`, and
