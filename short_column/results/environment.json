@@ -1,0 +1,11 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "pandas": "3.0.5",
+  "matplotlib": "3.11.2",
+  "platform": "Linux-6.18.44-fc-v1362-x86_64-with-glibc2.39",
+  "cpu_model": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "memory_total": "8216312 kB",
+  "cpu_count": 2
+}
