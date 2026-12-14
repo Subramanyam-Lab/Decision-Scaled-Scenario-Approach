@@ -1,6 +1,6 @@
 # Code and data for "Decision Scaling for Rare Chance-Constrained Programs"
 
-This archive contains the source code and the result files of the numerical
+This repository contains the source code and the result files of the numerical
 experiments in Section 6 of the paper. The experiments compare the classical
 scenario approach (SA) with the decision-scaled SA on two benchmark problems.
 
@@ -123,3 +123,18 @@ recomputes `summary.csv` from the distributed `raw_results.csv`, and
   environment variables `OMP_NUM_THREADS`, `OPENBLAS_NUM_THREADS`, and
   `MKL_NUM_THREADS` to 1 fixes the number of threads. The distributed results
   of both experiments were produced with these variables set to 1.
+
+## Citation
+
+If you find this repository helpful or use our code in your research, please consider citing our paper:
+
+```bibtex
+@article{choi2026decision,
+  title={Decision Scaling for Rare Chance-Constrained Programs},
+  author={Choi, Jaeseok and Deo, Anand and Lagoa, Constantino and Subramanyam, Anirudh},
+  journal={arXiv preprint arXiv:2603.17344},
+  year={2026}
+}
+```
+
+For any questions or support, please open an issue in the repository.
